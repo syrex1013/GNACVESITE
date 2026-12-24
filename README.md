@@ -138,3 +138,5 @@ Once the new domain answers, ask the GCVE project to repoint the GNA-115 directo
 - Published records are immutable in substance; corrections are published as new records that reference the original advisory.
 - Turnstile is optional in development and required in production; a deployment without keys will accept submissions unverified.
 - No license is declared for this repository yet.
+
+<!-- GitAds-Verify: 8DE372064A5C455F1488F24510DAA29F -->
