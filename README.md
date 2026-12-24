@@ -140,3 +140,8 @@ Once the new domain answers, ask the GCVE project to repoint the GNA-115 directo
 - No license is declared for this repository yet.
 
 <!-- GitAds-Verify: 8DE372064A5C455F1488F24510DAA29F -->
+
+[![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=syrex1013%2Fgnacvesite%40github&report=1)](https://gitads.dev/v1/ad-track?source=syrex1013%2Fgnacvesite%40github)
+
+[![Report](https://gitads.dev/report-ad-flag.svg)](https://gitads.dev/report-ad?source=syrex1013%2Fgnacvesite%40github "Report this sponsored post")
+
